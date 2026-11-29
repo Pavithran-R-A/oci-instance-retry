@@ -192,129 +192,70 @@ jobs:
 # Scheduler wake-up: 2026-11-11 11:24 IST (comment-only; >30 minutes since latest scheduled A1 run #237; six-hour repair cooldown elapsed)
 # Scheduler wake-up: 2026-11-11 18:27 IST (comment-only; >30 minutes since latest scheduled A1 run #237; six-hour repair cooldown elapsed)
 # Scheduler wake-up: 2026-11-12 01:10 IST (comment-only; >30 minutes since latest scheduled A1 run #237; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-12 07:53 IST (comment-only; >30 minutes since latest scheduled A1 run #241; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-12 14:48 IST (comment-only; >30 minutes since latest scheduled A1 run; prior repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-12 21:17 IST (comment-only; six-hour cooldown since Repair #73 elapsed; scheduler still stale)
-
 # Scheduler wake-up: 2026-11-13 04:17 IST (comment-only; >30 minutes since scheduled A1 run #245; prior repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-13 10:28 IST (comment-only; >30 minutes since scheduled A1 run #247; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-13 17:09 IST (comment-only; >30 minutes since scheduled A1 run #247; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-13 23:14 IST (comment-only; >30 minutes since scheduled A1 run #247; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-14 06:27 IST (comment-only; >30 minutes since scheduled A1 run #251; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-14 13:44 IST (comment-only; >30 minutes since scheduled A1 run #253; prior successful repair >6h ago)
-
 # Scheduler wake-up: 2026-11-14 20:07 IST (comment-only; >30 minutes since scheduled A1 run #253; Repair #80 >6h old)
-
 # Scheduler wake-up: 2026-11-15 02:42 IST (comment-only; >30 minutes since scheduled A1 run #256; Repair #81 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-15 09:15 IST (comment-only; >30 minutes since scheduled A1 run #258; Repair #82 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-15 15:15 IST (comment-only; >30m since scheduled A1 run #258; Repair #83 is over 6h old)
-
 # Scheduler wake-up: 2026-11-15 22:00 IST (comment-only; >30m since scheduled A1 run #258; Repair #84 is more than 6h old)
-
 # Scheduler wake-up: 2026-11-16 04:09 IST (comment-only; >30 minutes since scheduled A1 run #262 at 02:45 IST; Repair #85 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-16 11:02 IST (comment-only; >30 minutes since scheduled A1 run #264; Repair #86 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-16 18:45 IST (comment-only; >30 minutes since scheduled A1 run #264; Repair #87 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-17 01:03 IST (comment-only; >30 minutes since scheduled A1 run #264; Repair #88 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-17 09:01 IST (comment-only; >30 minutes since scheduled A1 run #268 at 08:06 IST; Repair #89 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-17 15:42 IST (comment-only; >30 minutes since scheduled A1 run #268; Repair #90 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-17 22:44 IST (comment-only; >30 minutes since scheduled A1 run #268; Repair #91 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-18 05:01 IST (comment-only; >30m since latest scheduled A1 run #268; six-hour repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-18 11:46 IST (comment-only; latest scheduled A1 run #273 is stale; prior repair cooldown elapsed)
 # Scheduler wake-up: 2026-11-18 12:07 IST (comment-only; >30 minutes since scheduled A1 #273; previous repair cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-18 13:07 IST (comment-only; >30m since schedule #273; Repair #93 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-18 19:41 IST (comment-only; six-hour cooldown since Repair #96 elapsed; scheduled A1 remains stale)
-
 # Scheduler wake-up: 2026-11-19 02:02 IST (comment-only; >30 minutes since latest scheduled A1 run; prior Repair #97 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-19 08:46 IST (comment-only; >30m since scheduled A1 run #279 at 07:28 IST; Repair #98 >6h old)
-
 # Scheduler wake-up: 2026-11-19 14:53 IST (comment-only; >30 minutes since scheduled A1 #279 at 07:28:59 IST; Repair #99 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-19 21:11 IST (comment-only; >30 minutes since scheduled A1 #279; Repair #100 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-20 03:19 IST (comment-only; >30 minutes since scheduled A1 run #279; Repair #101 >6h old)
-
 # Scheduler wake-up: 2026-11-20 09:46 IST (comment-only; >30m since scheduled A1 #284 at 08:15 IST; Repair #102 >6h old)
-
 # Scheduler wake-up: 2026-11-20 16:12 IST (comment-only; >30m since scheduled A1 run #284 at 08:15 IST; Repair #103 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-20 22:55 IST (comment-only; >30m since scheduled A1 #284; Repair #104 >6h old)
-
 # Scheduler wake-up: 2026-11-21 05:21 IST (comment-only; >30m since scheduled A1 #288 at 04:49 IST; Repair #105 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-21 11:49 IST (comment-only; >30 minutes since latest scheduled A1 run #290; Repair #106 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-21 18:05 IST (comment-only; >30 minutes since scheduled A1 run #290; Repair #107 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-22 00:37 IST (comment-only; >30m since latest scheduled A1 run #290; Repair #108 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-22 05:52 IST (comment-only; new scheduler stall after scheduled A1 run #294 at 05:16 IST; >30 minutes without another schedule event; distinct recurrence after prior repair)
-
 # Scheduler wake-up: 2026-11-22 12:14 IST (comment-only; >30 minutes since latest scheduled A1 run #294 at 05:16 IST; Repair #110 six-hour cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-22 18:51 IST (comment-only; >30m since latest scheduled A1 run #294; Repair #111 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-23 01:12 IST (comment-only; >30m since scheduled A1 #294; Repair #112 cooldown elapsed)
 # Scheduler wake-up: 2026-11-23 08:24 IST (verified disable/enable states and immediate dispatch)
-
 # Scheduler wake-up: 2026-11-23 15:14 IST (comment-only; six-hour cooldown elapsed; A1 schedule-event run #299 is stale)
-
 # Scheduler wake-up: 2026-11-23 21:31 IST (comment-only; six-hour repair cooldown elapsed; scheduled A1 run remains overdue)
-
 # Scheduler wake-up: 2026-11-24 03:50 IST (comment-only; six-hour cooldown since Repair #116 elapsed; latest scheduled A1 run #299 remains stale)
-
 # Scheduler wake-up: 2026-11-24 10:07 IST (comment-only; six-hour cooldown since Repair #117 elapsed; latest scheduled A1 run #299 remains stale)
-
 # Scheduler wake-up: 2026-11-24 16:45 IST (comment-only; >30 minutes since latest scheduled A1 run #299; Repair #118 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-24 23:36 IST (comment-only; six-hour cooldown elapsed; latest scheduled A1 run #299 remains stale)
-
 # Scheduler wake-up: 2026-11-25 05:50 IST (comment-only; latest scheduled A1 run #299 is stale; six-hour cooldown since Repair #120 elapsed)
-
 # Scheduler wake-up: 2026-11-25 11:58 IST (comment-only; >30 minutes since latest scheduled A1 run #299; six-hour cooldown since Repair #121 elapsed)
-
 # Scheduler wake-up: 2026-11-25 19:40 IST (comment-only; latest scheduled A1 run #299 is stale; six-hour cooldown since Repair #122 elapsed)
-
 # Scheduler wake-up: 2026-11-26 02:41 IST (comment-only; >30 minutes since latest schedule-event A1 run #299; six-hour cooldown since Repair #123 elapsed)
-
 # Scheduler wake-up: 2026-11-26 10:21 IST (comment-only; >30 minutes since latest scheduled A1 run #311; Repair #124 >6h old)
-
 # Scheduler wake-up: 2026-11-26 16:47 IST (comment-only; >30 minutes since latest scheduled A1 run #311; Repair #125 more than 6 hours old)
-
 # Scheduler wake-up: 2026-11-26 23:17 IST (comment-only; >30 minutes since latest schedule-event A1 run #311; Repair #126 more than 6 hours old)
-
 # Scheduler wake-up: 2026-11-27 05:44 IST (comment-only; >30 minutes since latest schedule-event A1 run #311; Repair #127 more than 6 hours old)
 # Scheduler wake-up: 2026-11-27 12:12 IST (comment-only; >30 minutes since latest scheduled A1 run #311; Repair #128 more than 6 hours old)
 # Scheduler wake-up: 2026-11-27 19:24 IST (comment-only; >30 minutes since latest schedule-event A1 run #311; Repair #129 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-28 02:24 IST (comment-only; >30 minutes since latest schedule-event A1 run #311; Repair #130 six-hour cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-28 08:36 IST (comment-only; >30 minutes since latest schedule-event A1 run #311; Repair #131 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-28 14:44 IST (comment-only; >30 minutes since scheduled A1 run #319; Repair #132 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-28 21:31 IST (comment-only; >30 minutes since scheduled A1 run #319; Repair #133 cooldown elapsed)
-
 # Scheduler wake-up: 2026-11-29 04:38 IST (comment-only; >30 minutes since scheduled A1 run #323 at 22:28 IST; Repair #134 more than 6 hours old)
-
 # Scheduler wake-up: 2026-11-29 10:51 IST (comment-only; >30 minutes since latest schedule-event A1 run #325 at 09:17 IST; six-hour cooldown since Repair #135 elapsed)
+
+# Scheduler wake-up: 2026-11-29 17:15 IST (comment-only; >30 minutes since latest schedule-event A1 run #325 at 09:17 IST; six-hour cooldown since Repair #136 elapsed)
