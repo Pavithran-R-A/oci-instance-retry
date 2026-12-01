@@ -271,3 +271,5 @@ jobs:
 
 # Scheduler wake-up: 2026-12-01 10:38 IST (comment-only; >30m since latest scheduled A1 run #329; six-hour cooldown since Repair #142 elapsed)
 # Scheduler wake-up: 2026-12-01 17:26 IST (comment-only; Repair #143 cooldown elapsed; latest scheduled A1 run #329 is stale)
+
+# Scheduler wake-up: 2026-12-01 23:35 IST (comment-only; >30 minutes since latest schedule-event A1 run; prior successful repair #144 is over 6 hours old)
